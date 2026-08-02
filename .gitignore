@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv-test/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Local agent/editor state — never shared
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# Deployment lives in a separate private repo; these are symlinks into it.
+k8s
+skaffold.yaml
